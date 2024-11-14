@@ -4,13 +4,13 @@
 $ python installation/install.py
 
 or manually install using
-$ conda env create -n armp_dev -f installation/environment.yml 
+$ conda env create -n ARMP_env -f installation/environment.yml 
 ```
 
 # Activate the environment
 
 ```
-$ conda activate armp_dev
+$ conda activate ARMP_env
 ```
 
 # Install the package
