@@ -12,7 +12,7 @@ $ conda activate armp_dev
 
 # Install the package
 
-## 1. Clone repo
+## 1. Clone repository
 clone the [ARMP GitHub repository](https://github.com/PCMDI/ARMP)
 ```
 $ git clone https://github.com/PCMDI/ARMP
