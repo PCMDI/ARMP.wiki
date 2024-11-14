@@ -2,6 +2,7 @@
 
 ```
 $ python installation/install.py
+
 or manually install using
 $ conda env create -n armp_dev -f installation/environment.yml 
 ```
