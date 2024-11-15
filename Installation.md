@@ -1,5 +1,5 @@
 # 1. Clone repository
-clone the [ARMP GitHub repository](https://github.com/PCMDI/ARMP)
+Clone the [ARMP GitHub repository](https://github.com/PCMDI/ARMP)
 ```
 $ git clone https://github.com/PCMDI/ARMP
 ```
