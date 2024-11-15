@@ -9,6 +9,7 @@ $ git clone https://github.com/PCMDI/ARMP
 ## 2.1 Create conda environment with dependencies
 
 ```
+$ cd ARMP
 $ conda env create -n ARMP_env -f installation/environment.yml 
 ```
 
@@ -21,9 +22,6 @@ $ conda activate ARMP_env
 # 4. Install the package
 
 Install the package locally
-```
-$ cd ARMP
-```
 ```
 $ python installation/install.py
 ```
