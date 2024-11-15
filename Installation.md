@@ -4,13 +4,15 @@ Clone the [ARMP GitHub repository](https://github.com/PCMDI/ARMP)
 $ git clone https://github.com/PCMDI/ARMP
 ```
 
-# 2. Create conda environment with dependencies
+# 2. Enable environment
+
+## 2.1 Create conda environment with dependencies
 
 ```
 $ conda env create -n ARMP_env -f installation/environment.yml 
 ```
 
-# 3. Activate the environment
+## 2.2 Activate the environment
 
 ```
 $ conda activate ARMP_env
