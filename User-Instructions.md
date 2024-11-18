@@ -6,7 +6,7 @@ Set ARMP workflow flags and variables
 
 ## 2. Prepare input data
 
-Prepare input file-pointer(as .in files) required to run ARMP in ARMP/data/ or user-defined `dir_in`
+Prepare input file-pointer(as .in files) required to run ARMP in `ARMP/data/` or user-defined `dir_in`
 
 A list of AR object/tag NetCDF files are specified in
 "{}_tag_list.in".format(model, ARDT)
@@ -36,7 +36,9 @@ $ python driver_clim.py
 ```
 
 
-## 2.1 Create conda environment with dependencies
+## 4. AR characteristics with BlobStats
+
+due to a [Known issue](https://github.com/PCMDI/ARMP/wiki/Known-issues) for installing BlobStats as python dependencies, the current version of the package require users to install and execute BlobStats offline. see instructions in `stats/blobstats.md`
 ```
 $ git clone https://github.com/PCMDI/ARMP
 ```
