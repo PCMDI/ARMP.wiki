@@ -44,3 +44,23 @@ Due to a [Known issue](https://github.com/PCMDI/ARMP/wiki/Known-issues) for inst
 ## 5. Metrics visualization
 
 Follow the instructions printed on screen from ARMP run, go to `graphics/` and custom and run desired plotting scripts. 
+
+
+
+# code structure of ARMP:
+
+`stats/`:
+
+    statistics for AR objects and climate data
+
+`metrics/`:
+
+    metrics functions
+
+`app/`:
+
+    scripts for metrics workflow, i.e., calculating `metrics/` of `stats/`
+
+`graphics/`:
+
+    plotting scripts, run as offline after executing ARMP
