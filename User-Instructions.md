@@ -38,7 +38,9 @@ $ python driver_clim.py
 
 ## 4. AR characteristics with BlobStats
 
-due to a [Known issue](https://github.com/PCMDI/ARMP/wiki/Known-issues) for installing BlobStats as python dependencies, the current version of the package require users to install and execute BlobStats offline. see instructions in `stats/blobstats.md`
-```
-$ git clone https://github.com/PCMDI/ARMP
-```
+Due to a [Known issue](https://github.com/PCMDI/ARMP/wiki/Known-issues) for installing BlobStats as a python env dependency, the current version of the package require users to install and execute BlobStats offline. see instructions in `stats/blobstats.md`
+
+
+## 5. Metrics visualization
+
+Follow the instructions printed on screen from ARMP run, go to `graphics/` and custom and run desired plotting scripts. 
