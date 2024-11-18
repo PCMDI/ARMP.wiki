@@ -6,14 +6,14 @@ Set workflow flags and variables
 
 ## 2. Prepare input data
 
-Prepare input file-pointer(as .txt files) required to run ARMP in ARMP/data/ or user-defined $dir_in
+Prepare input file-pointer(as .in files) required to run ARMP in ARMP/data/ or user-defined $dir_in
 
 a list of AR object/tag NetCDF files are specified in
-"{}_tag_list.txt".format(model, ARDT)
+"{}_tag_list.in".format(model, ARDT)
 
 for AR-related climate variable analysis e.g., precipitation, 
 a list of climate data files need to be included in
-"{}_{}_clim_list.txt".format(model, clim_var_name)
+"{}_{}_clim_list.in".format(model, clim_var_name)
 
 ## 3. Run ARMP
 
