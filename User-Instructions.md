@@ -2,7 +2,7 @@
 
 ## 1. Create your project in ARMP/params/config.in
 
-Set workflow flags and variables 
+Set ARMP workflow flags and variables 
 
 ## 2. Prepare input data
 
