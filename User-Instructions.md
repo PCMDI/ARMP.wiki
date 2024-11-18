@@ -6,7 +6,7 @@ Set workflow flags and variables
 
 ## 2. Prepare input data
 
-Prepare input file-pointer(as .in files) required to run ARMP in ARMP/data/ or user-defined $dir_in
+Prepare input file-pointer(as .in files) required to run ARMP in ARMP/data/ or user-defined `dir_in`
 
 A list of AR object/tag NetCDF files are specified in
 "{}_tag_list.in".format(model, ARDT)
@@ -23,7 +23,7 @@ ARMP is driven by the driver*.py scripts
 $ python driver_AR.py
 ```
 
-If more climate data analysis is desired and the processed AR tag files are already in place, 
+If more climate data analysis is desired and the processed AR tag files are already in `dir_out`, 
 
 set `restart = True` and `include_clim = True`
 
