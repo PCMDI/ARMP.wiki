@@ -23,7 +23,7 @@ ARMP is driven by the driver*.py scripts
 $ python driver_AR.py
 ```
 
-If more climate data analysis is desired and the processed AR tag files are already in `dir_out`, 
+If more climate data analysis is desired and the processed AR tag files are already in `output` or `dir_out`, 
 
 set `restart = True` and `include_clim = True`
 
