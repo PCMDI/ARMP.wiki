@@ -17,6 +17,8 @@ A list of climate data files need to be included in
 
 [PLACEHOLDER FOR config.in]
 
+## 3.Installation
+
 [PALCEHOLDER FOR INSTALLATION]
 ```
 git clone [REPO]
@@ -24,11 +26,12 @@ cd ARMP
 pip install .
 ```
 
-## 3. Run ARMP
+## 4. Run ARMP
 
 ARMP is driven by the driver*.py scripts
 
 ```
+$ cd ARMP
 $ python driver_AR.py
 ```
 
@@ -45,12 +48,12 @@ $ python driver_clim.py
 ```
 
 
-## 4. AR characteristics with BlobStats
+## 5. AR characteristics with BlobStats
 
 Due to a [Known issue](https://github.com/PCMDI/ARMP/wiki/Known-issues) for installing BlobStats as a python env dependency, the current version of the package require users to install and execute BlobStats offline. see instructions in `stats/blobstats.md`
 
 
-## 5. Metrics visualization
+## 6. Metrics visualization
 
 Follow the instructions printed on screen from ARMP run, go to `graphics/` and custom and run desired plotting scripts. 
 
