@@ -15,14 +15,14 @@ Optionally, for AR-related climate variable analysis e.g., precipitation,
 A list of climate data files need to be included in
 "{}_{}_clim_list.in".format(model, clim_var_name)
 
-[PLACEHOLDER FOR config.in]
+.in pointer files and .nc data files are not necessary in the same directory
 
 ## 3.Installation
 
-[PALCEHOLDER FOR INSTALLATION]
+install the package each time we create a new project, i.e., when config.in is modified. 
+
+in package root directory
 ```
-git clone [REPO]
-cd ARMP
 pip install .
 ```
 
