@@ -15,6 +15,15 @@ Optionally, for AR-related climate variable analysis e.g., precipitation,
 A list of climate data files need to be included in
 "{}_{}_clim_list.in".format(model, clim_var_name)
 
+[PLACEHOLDER FOR config.in]
+
+[PALCEHOLDER FOR INSTALLATION]
+```
+git clone [REPO]
+cd ARMP
+pip install .
+```
+
 ## 3. Run ARMP
 
 ARMP is driven by the driver*.py scripts
