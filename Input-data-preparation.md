@@ -12,4 +12,5 @@ srun -n 32 $TE/BlobStats --in_list ERA5_stats_in_list.txt --out_file ERA5_stats_
 
 srun -n 32 $TE/BlobStats --in_list cmip6_BCC-CSM2-MR_stats_in_list.txt --out_file cmip6_BCC-CSM2-MR_stats_out_list.txt --out "centlat,centlon,area,wtpcawidth,wtpcalength" --var "binary_tag" --wtvar "_VECMAG(uhusavi,vhusavi)" --findblobs --latname lat --lonname lon
 ```
-save file as `case_name+"_blobstats.txt"` before calling `app/ar_character.py` and `app/ar_metrics_character_bias.py`.
+
+Save file as `case_name+"_blobstats.txt"` before calling `app/ar_character.py` and `app/ar_metrics_character_bias.py`.
