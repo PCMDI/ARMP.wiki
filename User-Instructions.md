@@ -65,18 +65,10 @@ Follow the instructions printed on screen from ARMP run, go to `graphics/` and c
 
 # code structure of ARMP:
 
-`stats/`:
+`stats/`: statistics for AR objects and climate data
 
-    statistics for AR objects and climate data
+`metrics/`: metrics functions
 
-`metrics/`:
+`app/`: scripts for metrics workflow, i.e., calculating `metrics/` of `stats/`
 
-    metrics functions
-
-`app/`:
-
-    scripts for metrics workflow, i.e., calculating `metrics/` of `stats/`
-
-`graphics/`:
-
-    plotting scripts, run as offline after executing ARMP
+`graphics/`: plotting scripts, run as offline after executing ARMP
