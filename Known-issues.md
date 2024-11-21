@@ -1,1 +1,1 @@
-* Some of optional packages may not work on MacOS with M1 CPU.
+* Some of optional packages (e.g. TempestExtreme) may not work on MacOS with M1 CPU.
