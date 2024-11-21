@@ -9,11 +9,11 @@ Set ARMP workflow flags and variables
 Prepare input file-pointer(as .in files) required to run ARMP in `ARMP/data/` or user-defined `dir_in`
 
 A list of AR object/tag NetCDF files are specified in
-`"{}_tag_list.in".format(model, ARDT)`
+`"{}_{}_tag_list.in".format(model, ARDT)`
 
 Optionally, for AR-related climate variable analysis e.g., precipitation, 
 A list of climate data files need to be included in
-`"{}_{}_clim_list.in".format(model, clim_var_name)`
+`"{}_{}_clim_list.in".format(model, clim_var)`
 
 `.in` pointer files and `.nc` data files are not necessary in the same directory
 
