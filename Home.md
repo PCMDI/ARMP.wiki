@@ -3,8 +3,8 @@ Welcome to the ARMP wiki!
 For users:
 
 * [Install](installation)
-* [User manual](User-Instructions)
 * [Input data preparation](https://github.com/PCMDI/ARMP/wiki/BlobStats-instructions)
+* [User manual](User-Instructions)
 
 For developers:
 
