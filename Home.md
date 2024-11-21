@@ -3,10 +3,10 @@ Welcome to the ARMP wiki!
 For users:
 
 * [Install](installation)
-* [User Manual](User-Instructions)
+* [User manual](User-Instructions)
 
 For developers:
 
-* [Developper Instruction](Developper-Instruction)
+* [Developer instruction](Developer-Instruction)
 * [Known issues](Known-issues)
 
