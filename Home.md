@@ -3,7 +3,7 @@ Welcome to the ARMP wiki!
 For users:
 
 * [Install](installation)
-* [BlobStats](Input-data-preparation)
+* [BlobStats](https://github.com/PCMDI/ARMP/wiki/BlobStats-(optional-AR-characteristics-statistic-tool))
 * [User manual](User-Instructions)
 
 For developers:
