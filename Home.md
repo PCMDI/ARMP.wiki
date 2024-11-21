@@ -4,7 +4,7 @@ For users:
 
 * [Install](installation)
 * [User manual](User-Instructions)
-* [BlobStats](https://github.com/PCMDI/ARMP/wiki/BlobStats-instructions)
+* [Input data preparation](https://github.com/PCMDI/ARMP/wiki/BlobStats-instructions)
 
 For developers:
 
